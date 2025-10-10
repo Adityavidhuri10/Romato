@@ -18,5 +18,18 @@ router.get('/',
     authMiddleWare.authUserMiddleWare,
     foodController.getFoodItems)
 
+router.post('/like',
+        authMiddleWare.authUserMiddleWare,
+        foodController.likeFood
+    )
 
+router.post('/save',
+        authMiddleWare.authUserMiddleWare,
+        foodController.saveFood       
+)    
+
+router.get('/save',
+    authMiddleWare.authUserMiddleWare,
+    foodController.getSavedFoods
+)
 module.exports = router;
